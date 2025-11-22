@@ -1,0 +1,5 @@
+{
+  "name": "Sổ bé ngoan",
+  "description": "An application to track a child's daily and monthly progress in preschool, including assessments on eating, sleeping, activities, and behavior, inspired by the Vietnamese 'Sổ bé ngoan'. It also includes teacher reviews and parent feedback sections.",
+  "requestFramePermissions": []
+}
